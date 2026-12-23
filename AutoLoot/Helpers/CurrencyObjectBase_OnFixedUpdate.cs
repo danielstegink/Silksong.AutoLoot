@@ -23,7 +23,8 @@ namespace AutoLoot.Helpers
         /// <param name="__instance"></param>
         private static void DoCollect(CurrencyObjectBase __instance)
         {
-            if (!__instance.activated && !CurrencyObjectBase.IsHeroDead)
+            if (!__instance.activated && 
+                !CurrencyObjectBase.IsHeroDead)
             {
                 //AutoLoot.instance.Log($"{__instance.name}: Collecting");
                 if ((bool)__instance.pickupEffect)
